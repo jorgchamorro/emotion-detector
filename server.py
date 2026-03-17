@@ -24,7 +24,7 @@ def render_index_page():
     """
     render index page with template
     """
-    return render_template('/oaqjp-final-project-emb-ai/templates/index.html')
+    return render_template('/templates/index.html')
 
 
 if __name__ == '__main__':
